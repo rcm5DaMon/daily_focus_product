@@ -451,7 +451,7 @@
           }
         },
         {
-          "label": "X300",
+          "label": "PO X500",
           "match": {
             "model_type": [
               "X300"
@@ -574,6 +574,118 @@
           "match": {
             "rofo_category": [
               "Accs Lifestyle"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "new7",
+      "name": "INFINIX",
+      "filter": {
+        "brand": [
+          "INFINIX"
+        ]
+      },
+      "columns": [
+        {
+          "label": "All Device",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ]
+          }
+        },
+        {
+          "label": "SMART 20",
+          "match": {
+            "model_type": [
+              "SMART 20"
+            ]
+          }
+        },
+        {
+          "label": "GT 50",
+          "match": {
+            "model_type": [
+              "GT 50"
+            ]
+          }
+        },
+        {
+          "label": "HOT 70",
+          "match": {
+            "model_type": [
+              "HOT 70"
+            ]
+          }
+        },
+        {
+          "label": "XPAD",
+          "match": {
+            "model_type": [
+              "XPAD"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "new8",
+      "name": "TECNO",
+      "filter": {
+        "brand": [
+          "TECNO"
+        ]
+      },
+      "columns": [
+        {
+          "label": "All Device",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ]
+          }
+        },
+        {
+          "label": "SPARK 50",
+          "match": {
+            "model_type": [
+              "SPARK 50"
+            ]
+          }
+        },
+        {
+          "label": "POVA 8",
+          "match": {
+            "model_type": [
+              "POVA 8"
+            ]
+          }
+        },
+        {
+          "label": "CAMON 50",
+          "match": {
+            "model_type": [
+              "CAMON 50"
+            ]
+          }
+        },
+        {
+          "label": "MEGAPAD 2",
+          "match": {
+            "model_type": [
+              "MEGAPAD 2"
+            ]
+          }
+        },
+        {
+          "label": "MEGAPAD SE2",
+          "match": {
+            "model_type": [
+              "MEGAPAD SE 2"
             ]
           }
         }
