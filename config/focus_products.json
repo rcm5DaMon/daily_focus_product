@@ -160,18 +160,18 @@
           }
         },
         {
-          "label": "A07",
+          "label": "A08",
           "match": {
             "model_type": [
-              "A07"
+              "A08"
             ]
           }
         },
         {
-          "label": "A17",
+          "label": "A18",
           "match": {
             "model_type": [
-              "A17"
+              "A18"
             ]
           }
         },
