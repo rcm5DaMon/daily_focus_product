@@ -712,6 +712,66 @@
           }
         }
       ]
+    },
+    {
+      "id": "new9",
+      "name": "MOTOROLA",
+      "filter": {
+        "brand": [
+          "MOTOROLA"
+        ]
+      },
+      "columns": [
+        {
+          "label": "All Device",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ]
+          }
+        },
+        {
+          "label": "G77 POWER",
+          "match": {
+            "model_type": [
+              "G77"
+            ]
+          }
+        },
+        {
+          "label": "G37",
+          "match": {
+            "model_type": [
+              "G37"
+            ]
+          }
+        },
+        {
+          "label": "G67",
+          "match": {
+            "model_type": [
+              "G67"
+            ]
+          }
+        },
+        {
+          "label": "RAZR 60",
+          "match": {
+            "model_type": [
+              "RAZR 60"
+            ]
+          }
+        },
+        {
+          "label": "PAD",
+          "match": {
+            "model_type": [
+              "PAD"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
