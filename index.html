@@ -163,7 +163,7 @@
 </div>
 <div class="toast" id="toast"></div>
 
-<script src="assets/engine.js?v=20261121"></script>
+<script src="assets/engine.js?v=20261207"></script>
 <script>
 "use strict";
 let DATA, CONFIG, TAB, VALS, BRANDS = [], isDraft = false;
@@ -234,7 +234,7 @@ const nonzero = v => v && v.some(x => x);
 // ----- Region 5 store list after filters -----
 function r5Stores() {
   return [...DATA.stores.values()].filter(s => s.region === "REGION 5" &&
-    (nonzero(VALS.get(s.site)) || (state.zero && zeroSalesStore(CONFIG, s))));
+    (nonzero(VALS.get(s.site)) || (state.zero && zeroSalesStore(CONFIG, s, TAB))));
 }
 const L_ = s => s.lob || "(no LOB)", T_ = s => s.tsh || "(no TSH)";
 
