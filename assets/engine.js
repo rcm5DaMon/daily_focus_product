@@ -132,9 +132,10 @@ function computeTab(data, config, tab, opts) {
   return sub ? { vals: out, sub } : out;
 }
 
-// Does a store pass config.zero_sales_store_filter (used for "show stores with no sales")?
-function zeroSalesStore(config, s) {
-  const r = config.zero_sales_store_filter || { status: ["Active"] };
+// Does a store pass the "show active stores with no sales" rule?
+// A tab can have its own rule (tab.zero_sales_store_filter, e.g. APPLE adds 2IBOX); otherwise the global one is used.
+function zeroSalesStore(config, s, tab) {
+  const r = (tab && tab.zero_sales_store_filter) || config.zero_sales_store_filter || { status: ["Active"] };
   const has = (k, v) => !r[k] || !r[k].length || r[k].map(U).includes(U(v));
   return has("status", s.status) && has("bu_category", s.bu) && has("lob", s.lob) && has("tsh", s.tsh);
 }
