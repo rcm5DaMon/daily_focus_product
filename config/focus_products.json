@@ -22,7 +22,7 @@
       "name": "APPLE",
       "filter": {
         "brand": [
-          "APPLE"
+          "OPPO"
         ]
       },
       "columns": [
@@ -379,6 +379,28 @@
           "match": {
             "model_type": [
               "X9"
+            ]
+          }
+        },
+        {
+          "label": "PO RENO 17",
+          "match": {
+            "model_type": [
+              "RENO 17"
+            ],
+            "ket_po": [
+              "PO"
+            ]
+          }
+        },
+        {
+          "label": "Watch 5",
+          "match": {
+            "model_type_detail": [
+              "WATCH 5"
+            ],
+            "ket_po": [
+              "PO"
             ]
           }
         }
