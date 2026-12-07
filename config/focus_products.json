@@ -25,6 +25,15 @@
           "APPLE"
         ]
       },
+      "zero_sales_store_filter": {
+        "status": [
+          "Active"
+        ],
+        "bu_category": [
+          "1MULTIBRAND",
+          "2IBOX"
+        ]
+      },
       "columns": [
         {
           "label": "All Device",
@@ -115,6 +124,15 @@
       "filter": {
         "brand": [
           "SAMSUNG"
+        ]
+      },
+      "zero_sales_store_filter": {
+        "status": [
+          "Active"
+        ],
+        "bu_category": [
+          "1MULTIBRAND",
+          "3NASA"
         ]
       },
       "columns": [
