@@ -790,6 +790,42 @@
           }
         }
       ]
+    },
+    {
+      "id": "new10",
+      "name": "ZTE & ITEL",
+      "filter": {
+        "brand": [
+          "ZTE",
+          "ITEL"
+        ]
+      },
+      "columns": [
+        {
+          "label": "ZTE",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ],
+            "brand": [
+              "ZTE"
+            ]
+          }
+        },
+        {
+          "label": "ITEL",
+          "match": {
+            "product_category": [
+              "Device"
+            ],
+            "brand": [
+              "ITEL"
+            ]
+          },
+          "total": true
+        }
+      ]
     }
   ]
 }
