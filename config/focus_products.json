@@ -800,6 +800,7 @@
           "ITEL"
         ]
       },
+      "brand_filter": true,
       "columns": [
         {
           "label": "ZTE",
