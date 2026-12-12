@@ -827,6 +827,110 @@
           "total": true
         }
       ]
+    },
+    {
+      "id": "new11",
+      "name": "HUAWEI",
+      "filter": {
+        "brand": [
+          "HUAWEI"
+        ]
+      },
+      "columns": [
+        {
+          "label": "All Device",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ]
+          }
+        },
+        {
+          "label": "PURA 90",
+          "match": {
+            "model_type": [
+              "P90"
+            ]
+          }
+        },
+        {
+          "label": "MATEPAD 11.5 2025",
+          "match": {
+            "model_type_detail": [
+              "MATEPAD 11.5 2025"
+            ]
+          }
+        },
+        {
+          "label": "MATEPAD AIR",
+          "match": {
+            "model_type_detail": [
+              "MATEPAD AIR"
+            ]
+          }
+        },
+        {
+          "label": "MATEPAD SE 11 2026",
+          "match": {
+            "model_type_detail": [
+              "MATEPAD SE 11 2026"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "new12",
+      "name": "NEW TAB",
+      "filter": {
+        "brand": [
+          "HONOR"
+        ]
+      },
+      "columns": [
+        {
+          "label": "All Device",
+          "total": true,
+          "match": {
+            "product_category": [
+              "Device"
+            ]
+          }
+        },
+        {
+          "label": "X8B",
+          "match": {
+            "model_type": [
+              "X8B"
+            ]
+          }
+        },
+        {
+          "label": "X7D",
+          "match": {
+            "model_type": [
+              "X7D"
+            ]
+          }
+        },
+        {
+          "label": "X6C",
+          "match": {
+            "model_type": [
+              "X6C"
+            ]
+          }
+        },
+        {
+          "label": "X5C",
+          "match": {
+            "model_type": [
+              "X5C"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
