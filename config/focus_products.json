@@ -942,6 +942,18 @@
       },
       "columns": [
         {
+          "label": "All Device",
+          "match": {
+            "brand": [
+              "REALME"
+            ],
+            "product_category": [
+              "Device"
+            ]
+          },
+          "total": true
+        },
+        {
           "label": "C01",
           "match": {
             "model_type": [
