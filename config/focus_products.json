@@ -401,13 +401,13 @@
           }
         },
         {
-          "label": "PO RENO 17",
+          "label": "Reno 17",
           "match": {
             "model_type": [
               "RENO 17"
             ],
             "ket_po": [
-              "PO"
+              "Non PO"
             ]
           }
         },
